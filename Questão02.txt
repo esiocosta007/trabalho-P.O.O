@@ -1,0 +1,11 @@
+02) Qual a diferença entre declarar um vetor com valor fixo e inicializá-lo com valores específicos?
+
+R = Com Valores fixos: cria-se um vetor, as posições existem, mas não têm valores definidos, ou seja, apenas cria os espaços.
+ex:
+
+int num[3];
+
+Com Valores Específicos: aqui o tamanho é definido e os valores já são colocados dentro.
+ex:
+
+int num[5] = {10, 20, 30, 40, 50};

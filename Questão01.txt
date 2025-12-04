@@ -1,0 +1,4 @@
+01)-O que é um vetor em C++? Explique com suas palavras.
+
+R= Um vetor em C++ é uma estrutura que permite guardar vários valores do mesmo tipo usando um único nome.
+É como uma gaveta com várias divisões: cada divisão guarda um valor, e você acessa cada valor pela posição.

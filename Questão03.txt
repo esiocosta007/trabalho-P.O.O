@@ -1,0 +1,6 @@
+03) O que é índice? Qual o intervalo válido para int notas[10];?
+
+índice é a posição de um elemento dentro do vetor;
+
+O intervalo válido em int notas[10] é de 0 a 9, pois existem 10 posições ao todo e em C++ os índices começam em 0.
+
